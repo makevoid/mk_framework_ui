@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/readme-banner-dark-1280x320.png">
+    <img src=".github/assets/readme-banner-light-1280x320.png" alt="MkFrame" width="100%">
+  </picture>
+</p>
+<p align="center"><b>JavaScript components for MK Framework · Pug templates · DOM diffing</b></p>
+
 # MK Framework UI · MkFrame
 
 #### A small JavaScript UI framework with DOM Diffing based off Pug templates.
